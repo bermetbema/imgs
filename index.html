@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Операционные системы и среды</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1>Операционные системы и среды</h1>
+      <p>Краткое описание: операционные системы управляют оборудованием, процессами и файлами.</p>
+      <button class="nav-toggle" id="navToggle"></button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">Главная</a>
+        <a href="#lectures">Лекции</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#about">Описание</a>
+      </nav>
+    </div>
+    <div class="banner">
+      <div class="banner-content">
+        <h2>Обучение операционным системам</h2>
+        <p>История, архитектура, функции и современные решения.</p>
+      </div>
+    </div>
+  </header>
+  <main class="container" id="home">
+    <section id="lectures" class="section">
+      <h2>Лекции</h2>
+      <p>Каталог из 9 лекций.</p>
+      <div class="cards-grid" id="lecturesRow"></div>
+    </section>
+    <section id="gallery" class="section">
+      <h2>Галерея</h2>
+      <p>Grid-галерея ОС.</p>
+      <div class="gallery-grid">
+        <figure><img src="images/os1.svg" alt="MS-DOS"><figcaption>MS-DOS</figcaption></figure>
+        <figure><img src="images/os2.svg" alt="Linux"><figcaption>Linux</figcaption></figure>
+        <figure><img src="images/os3.svg" alt="Unix"><figcaption>Unix</figcaption></figure>
+        <figure><img src="images/os4.svg" alt="Windows"><figcaption>Windows</figcaption></figure>
+        <figure><img src="images/os5.svg" alt="macOS"><figcaption>macOS</figcaption></figure>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <h2>Описание</h2>
+      <div class="info-cards">
+        <article class="info-card">
+          <h3>Что такое ОС</h3>
+          <p>Операционная система управляет ресурсами и выполняет приложения.</p>
+        </article>
+        <article class="info-card">
+          <h3>Роль ОС</h3>
+          <p>Формирует абстракцию оборудования для программ и пользователей.</p>
+        </article>
+        <article class="info-card">
+          <h3>Среды</h3>
+          <p>Графические и командные оболочки создают рабочие пространства.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p> 2026 Операционные системы и среды</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
